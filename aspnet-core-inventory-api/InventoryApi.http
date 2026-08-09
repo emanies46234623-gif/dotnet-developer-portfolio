@@ -1,0 +1,20 @@
+@InventoryApi_HostAddress = http://localhost:5180
+
+### Get all products
+GET {{InventoryApi_HostAddress}}/api/products
+Accept: application/json
+
+### Create a product
+POST {{InventoryApi_HostAddress}}/api/products
+Content-Type: application/json
+
+{
+  "name": "Mechanical Keyboard",
+  "description": "Compact keyboard for development work",
+  "price": 79.99,
+  "quantity": 15
+}
+
+### Search in-stock products
+GET {{InventoryApi_HostAddress}}/api/products?search=keyboard&inStock=true
+Accept: application/json
