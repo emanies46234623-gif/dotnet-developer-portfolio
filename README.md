@@ -1,60 +1,98 @@
 # .NET Developer Portfolio
 
-A collection of practical C# and .NET projects showcasing ASP.NET Core, SQL Server, ADO.NET, WinForms, LINQ, CRUD operations, and database-driven application development.
+A collection of practical C# and .NET projects showcasing ASP.NET Core, SQL Server, ADO.NET, WPF, WinForms, LINQ, CRUD operations, and database-driven application development.
 
-## Projects
+## 🚀 Projects
 
-### 1\. Student Record Management System
+### 1. Student Record Management System
+**Tech:** C# • WinForms • ADO.NET • SQL Server
 
-C# WinForms + SQL Server application featuring authentication, student record management, search, and CRUD operations.
+Student management application featuring authentication, record management, search functionality, database integration, and CRUD operations.
 
-### 2\. School Management CRUD System
+🔗 [View Project](./student-record-management-system)
 
-C# WinForms application using ADO.NET and SQL Server to manage students, teachers, courses, and departments.
+---
 
-### 3\. ASP.NET Core MVC Basics
+### 2. ASP.NET Core MVC
+**Tech:** C# • ASP.NET Core • MVC • Razor
 
-ASP.NET Core MVC project demonstrating controllers, Razor views, routing, layouts, models, and web application structure.
+Web application demonstrating ASP.NET Core MVC fundamentals including controllers, models, Razor views, routing, layouts, and application structure.
 
-### 4\. Patient Record Manager
+🔗 [View Project](./aspnet-core-mvc-basics)
 
-C# WinForms and ADO.NET application demonstrating SQL Server connectivity and CRUD operations.
+---
 
-### 5\. C# LINQ Practice
+### 3. Food Delivery Management System
+**Tech:** C# • WPF • XAML • .NET • SQL Server
 
-Examples demonstrating filtering, sorting, grouping, projections, and LINQ query operations.
+Desktop food delivery management application featuring user authentication, menu management, order processing, filtering, administrative controls, and dashboard statistics.
 
-### 6\. BackgroundWorker Progress Demo
+🔗 [View Project](./food-delivery-management-system)
 
-C# WinForms example demonstrating background processing, progress reporting, and responsive UI behavior.
+---
 
-\### 7. Food Delivery Management System
+### 4. School Management CRUD System
+**Tech:** C# • WinForms • ADO.NET • SQL Server
 
-\*\*Technologies:\*\* C#, WPF, .NET, SQL Server
+Database-driven school management application for managing students, teachers, courses, and departments.
 
-A desktop food delivery management application featuring user authentication, menu management, order processing, filtering, administrative controls, and dashboard statistics.
+🔗 [View Project](./school-management-crud-winforms)
 
-## Tech Stack
+---
 
-* C#
-* .NET / .NET Core
-* ASP.NET Core MVC
-* SQL Server
-* ADO.NET
-* WinForms
-* LINQ
-* Git \& GitHub
+### 5. Patient Record Manager
+**Tech:** C# • WinForms • ADO.NET • SQL Server
 
-## Currently Learning
+Patient record management application demonstrating SQL Server connectivity and CRUD operations using ADO.NET.
 
-* ASP.NET Core Web API
-* REST APIs
-* Entity Framework Core
-* Dependency Injection
-* async/await
-* Authentication \& Authorization
-* Unit Testing
+🔗 [View Project](./patient-record-manager-adonet)
 
-## Goal
+---
 
-I am currently seeking a .NET Developer internship or junior-level opportunity where I can contribute to real-world projects and continue developing my backend and software engineering skills.
+### 6. C# LINQ Practice
+**Tech:** C# • .NET • LINQ
+
+Practical examples covering LINQ filtering, sorting, grouping, projections, and query operations.
+
+🔗 [View Project](./csharp-linq-practice)
+
+---
+
+### 7. BackgroundWorker Progress Demo
+**Tech:** C# • WinForms • .NET
+
+Desktop application demonstrating background processing, progress reporting, and responsive UI behavior.
+
+🔗 [View Project](./csharp-background-worker-demo)
+
+---
+
+## 🛠️ Tech Stack
+
+- C#
+- .NET / .NET Core
+- ASP.NET Core MVC
+- WPF
+- XAML
+- WinForms
+- SQL Server
+- ADO.NET
+- LINQ
+- Object-Oriented Programming
+- CRUD Operations
+- Git & GitHub
+
+## 📚 Currently Learning
+
+- ASP.NET Core Web API
+- REST API Development
+- Entity Framework Core
+- Dependency Injection
+- async / await
+- Authentication & Authorization
+- Unit Testing
+- Clean Architecture
+
+## 🎯 Career Goal
+
+I am currently seeking a .NET Developer internship or junior software development opportunity where I can apply my C# and .NET knowledge, contribute to real-world projects, and continue developing my backend and software engineering skills.
