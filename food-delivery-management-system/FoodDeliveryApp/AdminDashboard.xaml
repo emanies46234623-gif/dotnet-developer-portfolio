@@ -1,0 +1,67 @@
+﻿<Window x:Class="FoodDeliveryApp.AdminDashboard"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="FoodDash - Admin Dashboard" 
+        Height="700" Width="1200"
+        WindowStartupLocation="CenterScreen">
+
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="220"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- Sidebar -->
+        <Border Grid.Column="0" Background="#2D3436">
+            <StackPanel>
+                <Border Background="#FF6B35" Height="120">
+                    <StackPanel VerticalAlignment="Center" Margin="20">
+                        <TextBlock Text="🍔" FontSize="36" Foreground="White"/>
+                        <TextBlock Text="FoodDash" FontSize="20" FontWeight="Bold" Foreground="White"/>
+                        <TextBlock Text="Admin Panel" FontSize="12" Foreground="#FFD4B0"/>
+                    </StackPanel>
+                </Border>
+
+                <StackPanel Margin="0,20,0,0">
+                    <Button x:Name="btnDashboard" Content="📊 Dashboard" Style="{StaticResource SidebarButton}" 
+                            Click="btnDashboard_Click"/>
+                    <Button x:Name="btnMenu" Content="🍽️ Menu Management" Style="{StaticResource SidebarButton}" 
+                            Click="btnMenu_Click"/>
+                    <Button x:Name="btnOrders" Content="📦 Order Management" Style="{StaticResource SidebarButton}" 
+                            Click="btnOrders_Click"/>
+
+                    <Border Height="1" Background="#444" Margin="15,20"/>
+
+                    <Button x:Name="btnLogout" Content="🚪 Logout" Style="{StaticResource SidebarButton}" 
+                            Click="btnLogout_Click"/>
+                </StackPanel>
+            </StackPanel>
+        </Border>
+
+        <!-- Main Content Area -->
+        <Grid Grid.Column="1">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="60"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+
+            <!-- Top Bar with Username -->
+            <Border Grid.Row="0" Background="White" BorderBrush="#EEE" BorderThickness="0,0,0,1">
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Center" Margin="20,0">
+                    <TextBlock x:Name="txtDateTime" Text="" VerticalAlignment="Center" Foreground="#555" Margin="0,0,20,0"/>
+
+                    <!-- ✅ USERNAME SHOW HOGA YAHAN -->
+                    <Border Background="#FF6B35" CornerRadius="20" Padding="12,5">
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="👤 " Foreground="White" FontSize="12" VerticalAlignment="Center"/>
+                            <TextBlock x:Name="txtLoggedInUser" Text="Admin" Foreground="White" FontWeight="Bold" VerticalAlignment="Center"/>
+                        </StackPanel>
+                    </Border>
+                </StackPanel>
+            </Border>
+
+            <!-- Content Frame -->
+            <Frame x:Name="MainFrame" Grid.Row="1" NavigationUIVisibility="Hidden"/>
+        </Grid>
+    </Grid>
+</Window>
